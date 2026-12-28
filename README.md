@@ -27,6 +27,8 @@ Projects will be added as they are completed. -->
 
 Project URL: [Single-Page CV](https://roadmap.sh/projects/single-page-cv)
 
+My Solution: [View my submitted solution](https://roadmap.sh/projects/single-page-cv/solutions?u=6adf673ff55db53af4c10bbf)
+
 ## Technologies
 
 - HTML5
