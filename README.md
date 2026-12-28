@@ -24,6 +24,9 @@ Projects will be added as they are completed. -->
        <p>Single Page CV</p>
 </a>
 
+
+Project URL: [Single-Page CV](https://roadmap.sh/projects/single-page-cv)
+
 ## Technologies
 
 - HTML5
