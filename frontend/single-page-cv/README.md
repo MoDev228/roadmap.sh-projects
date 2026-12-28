@@ -4,5 +4,4 @@ This repository contains my solutions to projects from [roadmap.sh](https://road
 
 The goal of this repository is to practice, improve my development skills, and document my progress through hands-on projects.
 
-Project Frontend
 https://roadmap.sh/projects/single-page-cv
